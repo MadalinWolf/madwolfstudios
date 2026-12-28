@@ -141,7 +141,7 @@ function DownloadPrompt({
         </h3>
         <p className="mt-3 text-sm leading-relaxed text-text-secondary">
           The download below is completely free — take it, no strings attached. If it&apos;s
-          worth something to you, you can support Madwolf Studios with a pay-what-you-want
+          worth something to you, you can support MadalinWolf with a pay-what-you-want
           donation — 1, 2.99, 5 or 10. Donors get nothing extra: everyone gets the same app.
         </p>
         <div className="mt-6 flex flex-col gap-3">
@@ -627,7 +627,7 @@ export function ProjectDetail({ project }: { project: Project }) {
         <Section id="development" eyebrow={eyebrow()} title="Development">
           <div className="card max-w-3xl p-6">
             <p className="text-sm leading-relaxed text-text-secondary">
-              {project.name} is actively developed at Madwolf Studios. Development progress is
+              {project.name} is actively developed at MadalinWolf. Development progress is
               documented through the Dev Log — new features, improvements, technical decisions and
               lessons learned.
             </p>

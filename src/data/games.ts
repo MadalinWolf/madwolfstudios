@@ -47,10 +47,10 @@ export const GAMES: Game[] = [
     status: 'in-development',
     featured: true,
     tagline:
-      'A color-matching balloon shooter about letters, family and coming home — clear a level, unlock a letter.\nIn development by Madalin Dinu at Madwolf Studios.',
+      'A color-matching balloon shooter about letters, family and coming home — clear a level, unlock a letter.\nIn development by Madalin Dinu at MadalinWolf.',
     seoTitle: 'Peaceletto — Game in Development',
     seoDescription:
-      'Peaceletto is a game currently in development at Madwolf Studios. Concept, gameplay, platforms, screenshots and release details will be published here as they are announced.',
+      'Peaceletto is a game currently in development at MadalinWolf. Concept, gameplay, platforms, screenshots and release details will be published here as they are announced.',
     concept: null,
     gameplay: null,
     info: [

@@ -4,15 +4,15 @@
    ========================================================= */
 
 export const SITE = {
-  name: 'MADWOLF STUDIOS',
+  name: 'MADALINWOLF',
   /** Sentence-case form used in <title>/meta tags (all-caps reads poorly in search results). */
-  namePlain: 'Madwolf Studios',
-  shortName: 'MADWOLF',
+  namePlain: 'MadalinWolf',
+  shortName: 'MADALINWOLF',
   monogram: 'MW',
   domain: 'https://madwolfstudios.com',
   tagline: 'Independent developer building apps, games and software from idea to reality.',
   description:
-    'Madwolf Studios is an independent software and game studio. Current projects: CofreTabs (privacy-first tab-saving browser extension), WOLFCANI (OnFocus Workspace), MadScope (open-source responsive testing) and Peaceletto.',
+    'MadalinWolf is an independent software and game studio. Current projects: CofreTabs (privacy-first tab-saving browser extension), WOLFCANI (OnFocus Workspace), MadScope (open-source responsive testing) and Peaceletto.',
   founder: {
     name: 'Madalin Dinu',
     role: 'FOUNDER / DEVELOPER',

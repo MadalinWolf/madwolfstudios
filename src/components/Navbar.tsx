@@ -24,14 +24,13 @@ export function Navbar() {
         <Link
           to="/"
           className="group flex items-center gap-3"
-          aria-label="MW MADWOLF STUDIOS — home page"
+          aria-label="MW MADALINWOLF — home page"
         >
           <span className="flex h-9 w-9 items-center justify-center border border-neon-lemon text-sm font-extrabold text-neon-lemon transition-glow group-hover:glow-lemon">
             {SITE.monogram}
           </span>{' '}
           <span className="text-[13px] font-extrabold tracking-[0.16em] text-neon-lemon sm:text-sm sm:tracking-[0.2em]">
-            {SITE.shortName}{' '}
-            <span className="font-medium text-text-muted">STUDIOS</span>
+            {SITE.shortName}
           </span>
         </Link>
 

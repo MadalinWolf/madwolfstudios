@@ -77,8 +77,8 @@ export const MADSCOPE_GALLERY: GalleryGroup[] = [
       {
         src: '/screenshots/preview-0141abc/10-about-panel.png',
         title: 'About MadScope',
-        text: 'Version, MIT license, Madwolf Studios and GitHub links, acknowledgments and keyboard shortcuts.',
-        alt: 'MadScope About panel showing version, MIT license, Madwolf Studios and GitHub links, acknowledgments and keyboard shortcuts',
+        text: 'Version, MIT license, MadalinWolf and GitHub links, acknowledgments and keyboard shortcuts.',
+        alt: 'MadScope About panel showing version, MIT license, MadalinWolf and GitHub links, acknowledgments and keyboard shortcuts',
       },
     ],
   },

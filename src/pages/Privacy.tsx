@@ -40,7 +40,7 @@ export function Privacy() {
       <PageHeader
         eyebrow="// PRIVACY"
         title="PRIVACY"
-        description="How madwolfstudios.com and Madwolf Studios products handle your data — short version: we collect nothing."
+        description="How madwolfstudios.com and MadalinWolf products handle your data — short version: we collect nothing."
       />
 
       <div className="mx-auto max-w-site space-y-10 px-5 py-14 sm:py-20">

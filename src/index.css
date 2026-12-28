@@ -6,7 +6,7 @@
 @tailwind utilities;
 
 /* =========================================================
-   MADWOLF STUDIOS — DESIGN TOKENS
+   MADALINWOLF — DESIGN TOKENS
    Structure = DARK GREY shades (never pure black, never white)
    Accents   = #CCFF00 (lemon) / #00FF41 (green) / #FF0000 (red)
    No other colors. No gradients introducing other hues.
@@ -68,7 +68,7 @@
 }
 
 /* Every border without an explicit color is a dark-grey separator.
-   Ring defaults are forced into the WOLFCANI/MADWOLF palette as well. */
+   Ring defaults are forced into the WOLFCANI/MADALINWOLF palette as well. */
 *,
 *::before,
 *::after {

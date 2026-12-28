@@ -184,7 +184,7 @@ export function About() {
       <PageHeader
         eyebrow={`// ${SITE.founder.role} → ${SITE.name}`}
         title="ABOUT"
-        description="Madwolf Studios is a one-person studio. This is the story behind it — who I am, what I'm building now, and how I work."
+        description="MadalinWolf is a one-person studio. This is the story behind it — who I am, what I'm building now, and how I work."
       />
 
       <div className="mx-auto max-w-site space-y-12 px-5 py-14 sm:py-20">
@@ -362,7 +362,7 @@ export function About() {
         <StorySection index="07" title="Now">
           <div className="max-w-3xl space-y-4 text-sm leading-relaxed text-text-secondary sm:text-base">
             <p>
-              Madwolf Studios is still small and still being written — one problem at a time, in
+              MadalinWolf is still small and still being written — one problem at a time, in
               public, through the{' '}
               <Link to="/dev-log" className="link">
                 dev log

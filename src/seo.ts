@@ -71,28 +71,28 @@ const SECTION_META: RouteMeta[] = [
     path: '/projects',
     title: `Projects — ${NAME}`,
     description:
-      'Projects from Madwolf Studios: CofreTabs, a privacy-first tab-saving browser extension, WOLFCANI, an OnFocus Workspace for students, MadScope, a released open-source responsive testing tool, and Peaceletto, a game in development.',
+      'Projects from MadalinWolf: CofreTabs, a privacy-first tab-saving browser extension, WOLFCANI, an OnFocus Workspace for students, MadScope, a released open-source responsive testing tool, and Peaceletto, a game in development.',
     robots: 'index',
   },
   {
     path: '/games',
     title: `Games — ${NAME}`,
     description:
-      'Games by Madwolf Studios. In development: Peaceletto — concept, screenshots and links will be published as they are announced.',
+      'Games by MadalinWolf. In development: Peaceletto — concept, screenshots and links will be published as they are announced.',
     robots: 'index',
   },
   {
     path: '/about',
     title: `About — ${NAME}`,
     description:
-      'Madwolf Studios is a one-person studio run by Madalin Dinu, building apps, games and software from idea to reality.',
+      'MadalinWolf is a one-person studio run by Madalin Dinu, building apps, games and software from idea to reality.',
     robots: 'index',
   },
   {
     path: '/dev-log',
     title: `Dev Log — ${NAME}`,
     description:
-      "Development journal from Madwolf Studios — what changed, what was learned and what's next on CofreTabs, MadScope, WOLFCANI and Peaceletto.",
+      "Development journal from MadalinWolf — what changed, what was learned and what's next on CofreTabs, MadScope, WOLFCANI and Peaceletto.",
     // No entries published yet → keep the empty page out of search results.
     // Flips back to 'index' automatically on the next build after the first
     // entry is added to src/data/devLog.ts.
@@ -102,7 +102,7 @@ const SECTION_META: RouteMeta[] = [
     path: '/contact',
     title: `Contact — ${NAME}`,
     description:
-      'Ways to reach Madwolf Studios. More channels open as the studio grows.',
+      'Ways to reach MadalinWolf. More channels open as the studio grows.',
     robots: 'index',
   },
   {
@@ -317,7 +317,7 @@ function blogNodes(): Thing[] {
       '@id': `${url}#blog`,
       name: `Dev Log — ${NAME}`,
       description:
-        "Development journal from Madwolf Studios — what changed, what was learned and what's next.",
+        "Development journal from MadalinWolf — what changed, what was learned and what's next.",
       url,
       inLanguage: 'en',
       publisher: { '@id': ORG_ID },

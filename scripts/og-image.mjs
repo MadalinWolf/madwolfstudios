@@ -34,7 +34,7 @@ function ogImageSvg() {
   <rect x="28" y="28" width="${width - 56}" height="${height - 56}" fill="none" stroke="${LEMON}" stroke-width="2" />
   <rect x="84" y="84" width="104" height="104" fill="${BG}" stroke="${LEMON}" stroke-width="3" />
   <text x="136" y="151" font-family="${MONO}" font-size="42" font-weight="bold" fill="${GREEN}" text-anchor="middle">MW</text>
-  <text x="84" y="330" font-family="${MONO}" font-size="66" font-weight="bold" letter-spacing="2" fill="${TEXT}">MADWOLF STUDIOS</text>
+  <text x="84" y="330" font-family="${MONO}" font-size="66" font-weight="bold" letter-spacing="2" fill="${TEXT}">MADALINWOLF</text>
   <rect x="86" y="362" width="180" height="6" fill="${LEMON}" />
   <text x="84" y="428" font-family="${MONO}" font-size="30" fill="${MUTED}">Independent software &amp; game studio</text>
   <text x="84" y="492" font-family="${MONO}" font-size="26" fill="${GREEN}">apps &#183; games &#183; software &#8212; from idea to reality</text>

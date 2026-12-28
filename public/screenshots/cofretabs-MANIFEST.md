@@ -4,7 +4,7 @@ Every CofreTabs image on this website is a capture of the real extension
 interface. This file records how each one was produced, in the same spirit as
 `preview-0141abc/MANIFEST.md` for MadScope.
 
-## v1.1.0 captures (current release)
+## v1.1.0 captures (previous release)
 
 Captured 2026-10-26 from the v1.1.0 build (`dist/` produced by
 `node scripts/build.mjs` from the `v1.1.0` tag, commit `729c500`).

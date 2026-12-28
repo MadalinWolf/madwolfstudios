@@ -61,7 +61,7 @@ export function Projects() {
       <PageHeader
         eyebrow="// SOFTWARE"
         title="PROJECTS"
-        description="Software projects built at Madwolf Studios."
+        description="Software projects built at MadalinWolf."
       />
 
       <div className="mx-auto max-w-site space-y-14 px-5 py-14 sm:py-20">

@@ -12,7 +12,7 @@ export function Contact() {
       <PageHeader
         eyebrow="// GET IN TOUCH"
         title="CONTACT"
-        description="Ways to reach Madwolf Studios. More channels open as the studio grows."
+        description="Ways to reach MadalinWolf. More channels open as the studio grows."
       />
 
       <div className="mx-auto grid max-w-site gap-10 px-5 py-14 sm:py-20 lg:grid-cols-[1.2fr_0.8fr] lg:items-start">

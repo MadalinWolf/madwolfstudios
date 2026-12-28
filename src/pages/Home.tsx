@@ -38,9 +38,7 @@ export function Home() {
               id="hero-title"
               className="mt-5 text-4xl font-extrabold uppercase leading-none tracking-tight text-neon-lemon text-glow-lemon sm:text-6xl lg:text-7xl"
             >
-              MADWOLF
-              <br />
-              STUDIOS
+              MADALINWOLF
             </h1>
 
             <p className="mt-6 max-w-xl text-sm leading-relaxed text-text-secondary sm:text-base">
@@ -238,7 +236,7 @@ export function Home() {
             <SectionHeader eyebrow="// THE STUDIO" title="ABOUT THE STUDIO" id="about-studio" />
             <div className="space-y-4 text-sm leading-relaxed text-text-secondary">
               <p>
-                Madwolf Studios is an independent studio run by{' '}
+                MadalinWolf is an independent studio run by{' '}
                 <span className="text-neon-lemon">{SITE.founder.name}</span> — one developer
                 building apps, games and software from idea to reality.
               </p>
@@ -273,7 +271,7 @@ export function Home() {
               {SITE.founder.role} → {SITE.name}
             </p>
             <p className="mt-4 text-sm leading-relaxed text-text-secondary">
-              The person behind Madwolf Studios.
+              The person behind MadalinWolf.
             </p>
             <a
               href="https://github.com/MadalinWolf"

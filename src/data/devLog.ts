@@ -65,6 +65,28 @@ export interface DevLogEntry {
 /** Published entries, newest first. Add yours here. */
 export const DEV_LOG: DevLogEntry[] = [
   {
+    id: 'cofretabs-v1-2-0-themes-rebrand',
+    date: '2026-12-28',
+    project: 'COFRETABS',
+    projectSlug: 'cofretabs',
+    version: 'v1.2.0',
+    title: 'Blush & Obsidian themes and the MadalinWolf rebrand',
+    summary:
+      'CofreTabs v1.2.0 adds two new themes, standardizes the studio name to MadalinWolf and ships a themed product page at madwolfstudios.com/cofretabs.',
+    details: [
+      'Two new selectable themes — Blush (soft pastel pink, rounded folder cards) and Obsidian (premium monochrome) — join the original Dark and Light, shared across the library and the injected panel through a live local theme broadcast',
+      'Saved theme preferences apply before first paint and persist across restarts in localStorage plus the existing vault metadata store; no new permissions were added',
+      'Studio branding standardized to MadalinWolf across source, documentation and website copy, and website links were removed from the in-app UI — the library now links only to its local privacy page and the GitHub repository',
+      'A dedicated static page at madwolfstudios.com/cofretabs mirrors all four app themes with a selector in the header next to the navigation, persisted per visitor',
+      'Full suite: 110/110 tests pass; tagged v1.2.0 and published as a GitHub Release with the packaged extension ZIP, while v1.1.0 and v1.0.0 stay downloadable from the releases page',
+    ],
+    links: [
+      { label: 'RELEASE v1.2.0', url: 'https://github.com/MadalinWolf/CofreTabs/releases/tag/v1.2.0' },
+      { label: 'COFRETABS PAGE', url: 'https://madwolfstudios.com/cofretabs' },
+      { label: 'GITHUB REPO', url: 'https://github.com/MadalinWolf/CofreTabs' },
+    ],
+  },
+  {
     id: 'cofretabs-website-launch',
     date: '2026-10-26',
     project: 'COFRETABS',
@@ -203,7 +225,7 @@ export const DEV_LOG: DevLogEntry[] = [
       'The original theme is now called Default, and the app gained an About panel with the real version, license and project links.',
     details: [
       'Renamed the original theme’s visible label from Existing to Default — the internal id and the localStorage key are untouched, so preferences saved by earlier releases keep working',
-      'Added an About MadScope panel above the footer: short description, Madwolf Studios with a link to the official website, source on GitHub, the actual app version (1.1.0), the MIT license with a link to the license text, and acknowledgments for Playwright, Chromium, React, Vite, Tauri and Tailwind CSS',
+      'Added an About MadScope panel above the footer: short description, MadalinWolf with a link to the official website, source on GitHub, the actual app version (1.1.0), the MIT license with a link to the license text, and acknowledgments for Playwright, Chromium, React, Vite, Tauri and Tailwind CSS',
       'Every value in the panel is sourced from the repository itself and guarded by unit tests, so the version or license can never silently drift',
       'Verified in a real browser: the selector shows exactly Default, Terminal and Light; the panel renders correctly in all three themes; the theme survives reloads; and legacy saved ids still apply — 19/19 live checks and 62/62 automated tests pass',
       'Small polish only: no new version or release was cut for this change',
@@ -211,7 +233,7 @@ export const DEV_LOG: DevLogEntry[] = [
     images: [
       {
         src: '/screenshots/madscope-about-panel.png',
-        alt: 'MadScope About panel — version, MIT license, Madwolf Studios and GitHub links in the Default theme',
+        alt: 'MadScope About panel — version, MIT license, MadalinWolf and GitHub links in the Default theme',
         caption: 'ABOUT MADSCOPE',
       },
     ],

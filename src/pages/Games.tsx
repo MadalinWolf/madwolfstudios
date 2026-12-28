@@ -15,7 +15,7 @@ export function Games() {
       <PageHeader
         eyebrow="// GAMES"
         title="GAMES"
-        description="Games in development at Madwolf Studios."
+        description="Games in development at MadalinWolf."
       />
 
       <div className="mx-auto max-w-site px-5 py-14 sm:py-20">

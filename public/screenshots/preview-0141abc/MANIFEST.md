@@ -22,7 +22,7 @@
 | `07-theme-default.png` | Theme: Default | The original MadScope design — now labelled Default (same theme, same saved preferences). |
 | `08-theme-terminal.png` | Theme: Terminal | Near-black green-tinted surfaces, terminal-green accents, monospaced technical elements. |
 | `09-theme-light.png` | Theme: Light | Bright white surfaces with dark readable text — for daylight work. |
-| `10-about-panel.png` | About MadScope | Version, MIT license, Madwolf Studios and GitHub links, acknowledgments and keyboard shortcuts. |
+| `10-about-panel.png` | About MadScope | Version, MIT license, MadalinWolf and GitHub links, acknowledgments and keyboard shortcuts. |
 
 No capture problems recorded.
 

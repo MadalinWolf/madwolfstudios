@@ -1,6 +1,6 @@
-# Madwolf Studios — Website
+# MadalinWolf — Website
 
-Official website of **Madwolf Studios** — independent developer building apps, games and software from idea to reality.
+Official website of **MadalinWolf** — independent developer building apps, games and software from idea to reality.
 
 - Domain: https://madwolfstudios.com
 - GitHub: https://github.com/MadalinWolf
