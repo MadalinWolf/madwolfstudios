@@ -1,8 +1,0 @@
-feat(cofretabs): publish v2.0.0 — Private Vault & Ghost Mode page update
-
-- Hero, download links, install steps and release status now point at
-  v2.0.0 (258/258 tests, checksummed zip on GitHub Releases)
-- Development-preview section becomes the released NEW IN v2.0.0 section
-  (honest note: independent security review pending)
-- Dev log gains the v2.0.0 Private Vault + Advanced Privacy entry;
-  older-releases list adds v1.4.0
