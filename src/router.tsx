@@ -44,6 +44,14 @@ function readPath(): string {
   return raw === '' ? '/' : raw
 }
 
+/**
+ * Routes served by a static file in public/ instead of the SPA shell
+ * (currently /projects/cofretabs — the full CofreTabs product page, a
+ * hand-written document with its own styles and theme picker). Navigating to
+ * one must be a real page load so the server returns that document.
+ */
+const STATIC_ROUTES = new Set(['/projects/cofretabs'])
+
 interface RouterValue {
   path: string
   navigate: (to: string) => void
@@ -71,6 +79,13 @@ export function RouterProvider({
     const hashIndex = to.indexOf('#')
     const targetPath = (hashIndex >= 0 ? to.slice(0, hashIndex) : to).replace(/\/+$/, '') || '/'
     const hash = hashIndex >= 0 ? to.slice(hashIndex + 1) : ''
+
+    // Static route: full page load so the server serves the static document
+    // (the SPA shell must not replace it with client-side rendering).
+    if (STATIC_ROUTES.has(targetPath)) {
+      window.location.assign(`${withBase(`${targetPath}/`)}${hash ? `#${hash}` : ''}`)
+      return
+    }
 
     if (targetPath !== readPath()) {
       window.history.pushState({}, '', withBase(targetPath) + (hash ? `#${hash}` : ''))

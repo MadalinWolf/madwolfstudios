@@ -20,6 +20,7 @@
  * The React code is executed through Vite's SSR module loader — no extra
  * dependencies, no framework migration.
  */
+import { existsSync } from 'node:fs'
 import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises'
 import path from 'node:path'
 import process from 'node:process'
@@ -96,6 +97,13 @@ try {
       url === '/'
         ? path.join(DIST, 'index.html')
         : path.join(DIST, ...url.slice(1).split('/'), 'index.html')
+    // Static pages shipped in public/ (e.g. /projects/cofretabs — the full
+    // CofreTabs product page) are copied into dist by Vite and must win over
+    // the SPA shell: never overwrite a file the build copied in.
+    if (url !== '/' && existsSync(outPath)) {
+      console.log(`prerender: ${url} (static file from public/ kept)`)
+      continue
+    }
     await mkdir(path.dirname(outPath), { recursive: true })
     await writeFile(outPath, buildPage(url), 'utf8')
     console.log(`prerender: ${url}`)
