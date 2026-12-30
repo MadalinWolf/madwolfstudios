@@ -94,19 +94,10 @@ body:has(.sw-page) :focus-visible {
   border-color: var(--sw-line);
 }
 
-.sw-page h1,
-.sw-page h2,
-.sw-page h3,
-.sw-page h4,
-.sw-page p,
-.sw-page ul,
-.sw-page ol,
-.sw-page dl,
-.sw-page dd,
-.sw-page figure {
-  margin: 0;
-  padding: 0;
-}
+/* Preflight (Tailwind base en index.css) ya pone a cero márgenes y paddings
+   de encabezados, párrafos y listas con especificidad de elemento. Este
+   reset NO se repite aquí: con ".sw-page elemento" (0,1,1) ganaría a todas
+   las reglas .sw-* de este archivo (0,1,0) y anularía su espaciado. */
 
 .sw-page ul,
 .sw-page ol {
