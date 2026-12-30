@@ -13,6 +13,7 @@ import { NotFound } from './pages/NotFound'
 import { Privacy } from './pages/Privacy'
 import { ProjectDetail } from './pages/ProjectDetail'
 import { Projects } from './pages/Projects'
+import { ServidetPage } from './pages/servidet/ServidetPage'
 import { RouterProvider, useRoute } from './router'
 import { applyDocumentMeta, getRouteMeta } from './seo'
 
@@ -42,6 +43,10 @@ function resolve(path: string): ReactElement {
       return <Contact />
     case path === '/privacy':
       return <Privacy />
+    case path === '/servidet':
+      // Página de entrega independiente: sin Navbar/Footer del sitio ni
+      // enlaces desde el resto de rutas (noindex, fuera del sitemap).
+      return <ServidetPage />
     default:
       return <NotFound />
   }
@@ -57,6 +62,17 @@ function Layout() {
   useEffect(() => {
     applyDocumentMeta(meta)
   }, [meta])
+
+  // /servidet renders standalone: no site chrome (navbar, footer, skip link
+  // of the portfolio) — the page brings its own header, footer and skip link,
+  // so it never looks like a section of the portfolio nor links to it.
+  if (path === '/servidet') {
+    return (
+      <main id="main" className="flex-1">
+        {element}
+      </main>
+    )
+  }
 
   return (
     <div className="flex min-h-screen flex-col bg-app">

@@ -22,8 +22,19 @@ export interface RouteMeta {
   /** Full <title> text. */
   title: string
   description: string
-  /** 'noindex' → keeps unfinished pages out of search results. */
-  robots: 'index' | 'noindex'
+  /**
+   * 'index'          → indexable, followed, listed in the sitemap.
+   * 'noindex'        → kept out of search results (unfinished pages).
+   * 'noindex,nofollow' → unlisted delivery page reachable only by its direct
+   *                     URL (/servidet/): not indexed, not followed, and
+   *                     never written into sitemap.xml.
+   */
+  robots: 'index' | 'noindex' | 'noindex,nofollow'
+}
+
+/** Exact robots directive for a route ('index, follow' when indexable). */
+function robotsContent(robots: RouteMeta['robots']): string {
+  return robots === 'index' ? 'index, follow' : robots
 }
 
 const NAME = SITE.namePlain
@@ -112,6 +123,16 @@ const SECTION_META: RouteMeta[] = [
       'Privacy policy for madwolfstudios.com: no cookies, no analytics, no tracking scripts — plus the data policies of CofreTabs and MadScope.',
     robots: 'index',
   },
+  {
+    // Página de entrega del proyecto SecureWatch (prácticas DAM en Servidet).
+    // Solo accesible por su URL directa: sin enlaces desde el resto del sitio,
+    // noindex/nofollow y excluida del sitemap por buildSitemapXml().
+    path: '/servidet',
+    title: 'SecureWatch — Proyecto final FCT',
+    description:
+      'Presentación y entrega final de SecureWatch: demostración técnica, características, arquitectura, resultados de la demostración y memoria técnica en PDF. Proyecto final FCT de Madalin Dinu (DAM) — UNIVERSAE y Servidet Soluciones Avanzadas S.L.',
+    robots: 'noindex,nofollow',
+  },
 ]
 
 /**
@@ -128,6 +149,10 @@ export const PRERENDER_PATHS: string[] = [
   '/dev-log',
   '/contact',
   '/privacy',
+  // Entrega de SecureWatch — se prerenderiza a dist/servidet/index.html pero
+  // su metadato robots es noindex,nofollow, así que buildSitemapXml() la
+  // excluye del sitemap (accesible solo por URL directa).
+  '/servidet',
 ]
 
 interface DetailEntry {
@@ -360,7 +385,7 @@ const SECTION_NAMES: Record<string, string> = {
 export function structuredData(path: string): Thing[] {
   const meta = getRouteMeta(path)
   // No schema for pages that should not appear in search at all.
-  if (meta.robots === 'noindex') return []
+  if (meta.robots !== 'index') return []
 
   const url = canonicalUrl(meta.path)
   const project = meta.path.startsWith('/projects/')
@@ -427,7 +452,7 @@ export function buildHeadHtml(path: string): string {
   const tags: string[] = [
     `<title>${escapeAttr(meta.title)}</title>`,
     metaTag('description', meta.description),
-    metaTag('robots', meta.robots === 'noindex' ? 'noindex' : 'index, follow'),
+    metaTag('robots', robotsContent(meta.robots)),
   ]
 
   if (meta.robots === 'index') {
@@ -614,7 +639,7 @@ export function applyDocumentMeta(meta: RouteMeta): void {
 
   document.title = meta.title
   upsertMeta('name', 'description', meta.description)
-  upsertMeta('name', 'robots', meta.robots === 'noindex' ? 'noindex' : 'index, follow')
+  upsertMeta('name', 'robots', robotsContent(meta.robots))
 
   // Canonical only for indexable pages — removed when navigating to a noindex page.
   const canonicalSelector = 'link[rel="canonical"]'
